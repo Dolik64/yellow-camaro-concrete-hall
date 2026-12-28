@@ -1,0 +1,6 @@
+*.blend1
+.DS_Store
+render*.png
+preview.png
+*.blend
+!concrete_hall_scene.blend
