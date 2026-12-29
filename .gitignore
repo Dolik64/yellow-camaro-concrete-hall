@@ -4,3 +4,5 @@ render*.png
 preview.png
 *.blend
 !concrete_hall_scene.blend
+meadow_assets/
+!sunset_meadow_scene.blend
