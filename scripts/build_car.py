@@ -27,12 +27,14 @@ STAGES = [  # input file, script
     ("Camaro_v3.blend", "panels"),
     ("Camaro_v4.blend", "realism"),
     ("Camaro_v5.blend", "doors"),
+    ("Camaro_v6.blend", "patina"),
 ]
 with tempfile.TemporaryDirectory() as work:
     shutil.copytree(os.path.join(here, "stages"), os.path.join(work, "scripts"))
     os.makedirs(os.path.join(work, "source", "source"))
     shutil.copy(car, os.path.join(work, "source", "source"))
     shutil.copytree(tex, os.path.join(work, "source", "textures"))
+    shutil.copytree(os.path.join(here, "..", "textures"), os.path.join(work, "textures"))
     env = dict(os.environ, FINAL="1")
     for i, (blend, script) in enumerate(STAGES, 1):
         print(f"[{i}/{len(STAGES)}] {script}", flush=True)
@@ -41,5 +43,5 @@ with tempfile.TemporaryDirectory() as work:
                            cwd=work, env=env, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
         if r.returncode:
             sys.exit(r.stdout[-3000:] + f"\nStage {script} failed.")
-    shutil.copy(os.path.join(work, "Camaro_v6.blend"), out)
+    shutil.copy(os.path.join(work, "Camaro_v7.blend"), out)
 print("Saved", out)

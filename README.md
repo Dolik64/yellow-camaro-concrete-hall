@@ -3,11 +3,11 @@
 ![Worn yellow 1970s Camaro in a wet concrete hall](images/camaro_hall.png)
 
 A parking hall built and lit in Blender: stained concrete, wet asphalt, daylight from the open side, ceiling tubes and a camera set for one shot.
-The download has the hall, the lights, the camera and procedural car materials (aged paint, chrome, tyres, glass).
+The download has the hall, the lights, the camera and car materials (sun-faded matte paint with rust, dusty chrome, tyres, glass).
 
 **The car itself is not included.** It is somebody else's model, so you download it from its author and one script rebuilds the picture from it.
 
-![Front wing: chipped paint, tyre and alloy wheel](images/detail.png)
+![Front wing: faded paint worn down to primer and rust, tyre and alloy wheel](images/detail.png)
 
 ## Open the hall
 
@@ -18,7 +18,7 @@ You need [Blender](https://www.blender.org/download/) 5.3 or newer.
 3. Press F12 (Numpad 0 shows the camera view).
 
 To use your own car, put it where the empty `CAR_GOES_HERE` stands (it marks the size; the front faces -Y) and give it the materials from the file.
-In **Scene Properties > Custom Properties** the sliders `Dust`, `Wear` and `Clearcoat` change the paint and `Wetness` changes the ground.
+In **Scene Properties > Custom Properties** the sliders `Fade` (sun damage), `Wear`, `Dust` and `Clearcoat` (brings gloss back) change the paint and `Wetness` changes the ground.
 The dirt and scuffs are placed for this car and this position.
 
 ## Rebuild the picture with the car
@@ -38,8 +38,9 @@ It takes under a minute, leaves the download unchanged and saves a new file with
 | `geometry`, `nose` | corrects length, wheelbase and stance, smooths the panels, adds grille blades and headlight rings |
 | `look`, `stage`, `controls` | first materials, the hall, the sliders |
 | `panels` | joins the roof, pillars and front wings into continuous sheet metal |
-| `realism` | paint with sharp clearcoat reflections, chips, rust and dust; chrome, tyres, asphalt, concrete, daylight |
+| `realism` | first version of the worn paint, still glossy; chrome, tyres, asphalt, concrete, daylight |
 | `doors` | joins the two halves of each door so no seam shows |
+| `patina` | replaces the shiny paint with old single-stage paint: chalky on top, worn through to primer and rust, scratches and rain streaks |
 
 The result is meant for still pictures. The original rig is not adapted to the changed body.
 
@@ -60,6 +61,7 @@ There is no single licence for everything here:
 | Hall, lights and materials in `concrete_hall_scene.blend` | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | `scripts/` | MIT, see `scripts/LICENSE` |
 | Daylight image inside the scene: [Courtyard](https://polyhaven.com/a/courtyard) by Greg Zaal, Poly Haven, as shipped with Blender | CC0 |
+| `textures/` (scratches, stains, chips; also packed in the scene): Scratches003, SurfaceImperfections001, 003 and 013, PaintedMetal002 from [ambientCG](https://ambientcg.com) | [CC0](https://docs.ambientcg.com/license/) |
 | `images/` and any render that shows the car | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), with the credit below |
 
 The car in the pictures: "2007/ROTB Bumblebee 1977 Camaro (RIGGED)" by D4U2, CC BY 4.0. Changes: corrected proportions, smoother and joined panels, new materials, added details.
